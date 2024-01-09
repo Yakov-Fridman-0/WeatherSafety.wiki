@@ -7,30 +7,30 @@ The file "active_devices.toml" has a table with the name of a member of DeviceNa
 The only value in the table is a boolean "active" that is True or False
 
 The file "calculation_config.toml" has parameters about calculation devices.
-The format is:</br>
+The format is:<br/>
 
-[<device_name>]</br>
-params = {key_1 = value_1, key_2 = value_2, ...}</br>
+[<device_name>]<br/>
+params = {key_1 = value_1, key_2 = value_2, ...}<br/>
 
 The file "serial_config.toml" has parameters about serial devices.
-The format is:</br>
+The format is:<br/>
 
-[<device_name>]</br>
-com_port = string value</br>
-baud_rate = int value</br>
+[<device_name>]<br/>
+com_port = string value<br/>
+baud_rate = int value<br/>
 
 ## Weather Safety Config Files
 Config files about weather safety are in the folder "safety_config".
 Default configuration are found in "default.toml". The format is:
 
-[parameter_name]</br>
-min = min value</br>
-max = max value</br>
-source = string, device name</br>
-interval = measuring interval in seconds</br>
-total_time = total time to check in safe zone</br>
+[parameter_name]<br/>
+min = min value<br/>
+max = max value<br/>
+source = string, device name<br/>
+interval = measuring interval in seconds<br/>
+total_time = total time to check in safe zone<br/>
 
-In the "default.toml" file all field should be filled.</br>
+In the "default.toml" file all field should be filled.<br/>
 
 If we need different configurations for some project, the files "last.toml" and "mast.toml". 
 If there are no default configurations for a parameter, the file has to specify all other fields.
