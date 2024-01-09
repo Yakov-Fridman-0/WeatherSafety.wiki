@@ -38,10 +38,10 @@ if there is a default configuration for a parameter, then only specific values c
 
 ## Database Configurations
 The database configurations are found in the "db_config.toml" file.
-The format is: </br>
-[database]</br>
-host = ip adrress (as string)</br>
-name = database name</br>
-user = username</br>
-password = password</br>
-schema = shcema name</br>
+The format is: <br/>
+[database]<br/>
+host = ip adrress (as string)<br/>
+name = database name<br/>
+user = username<br/>
+password = password<br/>
+schema = shcema name<br/>
