@@ -34,4 +34,14 @@ In the "default.toml" file all field should be filled.<br/>
 
 If we need different configurations for some project, the files "last.toml" and "mast.toml". 
 If there are no default configurations for a parameter, the file has to specify all other fields.
-if there is a default configuration for a parameter, then only speific values can be changed. 
+if there is a default configuration for a parameter, then only specific values can be changed. 
+
+## Database Configurations
+The database configurations are found in the "db_config.toml" file.
+The format is: </br>
+[database]</br>
+host = ip adrress (as string)</br>
+name = database name</br>
+user = username</br>
+password = password</br>
+schema = shcema name</br>
