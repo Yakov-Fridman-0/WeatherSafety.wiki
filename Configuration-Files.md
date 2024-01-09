@@ -9,7 +9,7 @@ The only value in the table is a boolean "active" that is True or False
 The file "calculation_config.toml" has parameters about calculation devices.
 The format is:<br/>
 
-[<device_name>]<br/>
+[device_name]<br/>
 params = {key_1 = value_1, key_2 = value_2, ...}<br/>
 
 The file "serial_config.toml" has parameters about serial devices.
